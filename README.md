@@ -72,9 +72,9 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BrianDiazC&show_icons=true&theme=radical&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF" />
-</p>
+
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=BrianDiazC&layout=compact&theme=radical)
+
 
 ---
 
@@ -87,7 +87,7 @@
 
 ## 👁 Visitor Counter
 
-![Visitor Count](https://komarev.com/ghpvc/?username=YOURUSERNAME&color=blueviolet&style=for-the-badge)
+![Visitor Count](https://komarev.com/ghpvc/?username=BrianDiazC&color=blueviolet&style=for-the-badge)
 
 ---
 
